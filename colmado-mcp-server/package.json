@@ -1,0 +1,44 @@
+{
+  "name": "colmado-mcp-server",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "author": "lapapa23",
+  "description": "Servidor MCP de pruebas en tiempo real, inspección DOM/3D/CSP y auditoría QA E2E para Colmado",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lapapa23/sistema-gestion-colmado.git",
+    "directory": "colmado-mcp-server"
+  },
+  "type": "module",
+  "bin": {
+    "colmado-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --http",
+    "dev": "tsx src/index.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "verify:full": "tsx scripts/verify-full.ts"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/express": "^2.0.2",
+    "@modelcontextprotocol/node": "^2.1.1",
+    "@modelcontextprotocol/server": "^2.3.1",
+    "express": "^5.1.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.3.1",
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

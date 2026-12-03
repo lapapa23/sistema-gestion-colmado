@@ -1,0 +1,32 @@
+name: Solicitud de mejora
+description: Propón una nueva funcionalidad o mejora para el Sistema de Gestión de Colmado.
+title: "[Mejora]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de proponer una funcionalidad, revisa `docs/phase-scope.md` para confirmar si pertenece a fases posteriores del roadmap (como NCF, ITBIS, DGII o impresión térmica).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema o necesidad operativa
+      description: ¿Qué situación diaria del colmado o del equipo de desarrollo resuelve esta propuesta?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solución propuesta
+      description: Describe cómo debería funcionar en la interfaz o en los servicios.
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Compatibilidad esperada
+      options:
+        - label: Debe funcionar offline primero (IndexedDB / Dexie)
+          required: false
+        - label: Respeta límites de roles (Dueño / Gerente / Cajero)
+          required: false

@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+
+  --font-sans: 'Manrope Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --bg: #f3f5f1;
+  --surface: #ffffff;
+  --surface-2: #f8faf7;
+  --surface-3: #edf2ec;
+  --surface-inverse: #0c1f17;
+  --text: #132019;
+  --text-2: #46584e;
+  --text-3: #7a8b81;
+  --text-inverse: #eaf4ee;
+
+  --border: #dfe7df;
+  --border-strong: #c8d5ca;
+
+  --primary: #0e7a58;
+  --primary-hover: #0b6549;
+  --primary-soft: #def3e9;
+  --primary-contrast: #ffffff;
+  --accent: #d58b1f;
+  --accent-soft: #fdf1dc;
+  --danger: #b83a33;
+  --danger-soft: #fbe8e6;
+  --success: #0e7a58;
+  --success-soft: #def3e9;
+  --warning: #a46912;
+  --warning-soft: #fbf0da;
+  --info: #2b6cb0;
+  --info-soft: #e5effa;
+
+  --shadow-1: 0 1px 2px rgba(19, 32, 25, 0.05);
+  --shadow-2: 0 12px 32px -20px rgba(19, 32, 25, 0.4);
+  --shadow-3: 0 36px 90px -40px rgba(8, 50, 35, 0.45);
+  --ring: 0 0 0 4px rgba(14, 122, 88, 0.14);
+
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  --sidebar-w: 264px;
+  --header-h: 64px;
+  --page-max: 1420px;
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --bg-glow-a: rgba(190, 226, 207, 0.55);
+  --bg-glow-b: rgba(250, 228, 190, 0.5);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #08100c;
+  --surface: #0f1914;
+  --surface-2: #121f18;
+  --surface-3: #182720;
+  --surface-inverse: #e9f2ec;
+  --text: #e9f2ec;
+  --text-2: #a8b9ae;
+  --text-3: #74877b;
+  --text-inverse: #0c1f17;
+
+  --border: #20332a;
+  --border-strong: #2d4537;
+
+  --primary: #3ddc9a;
+  --primary-hover: #66e8b2;
+  --primary-soft: #12352a;
+  --primary-contrast: #062017;
+  --accent: #f0b45c;
+  --accent-soft: #342612;
+  --danger: #f07a72;
+  --danger-soft: #3a1b18;
+  --success: #3ddc9a;
+  --success-soft: #12352a;
+  --warning: #e0a44a;
+  --warning-soft: #33260f;
+  --info: #7db8f0;
+  --info-soft: #10293f;
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 16px 40px -24px rgba(0, 0, 0, 0.9);
+  --shadow-3: 0 40px 100px -40px rgba(0, 0, 0, 0.95);
+  --ring: 0 0 0 4px rgba(61, 220, 154, 0.18);
+
+  --bg-glow-a: rgba(18, 70, 50, 0.45);
+  --bg-glow-b: rgba(90, 60, 20, 0.28);
+}

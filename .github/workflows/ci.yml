@@ -1,0 +1,50 @@
+name: Integración Continua (CI)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  verify:
+    name: Typecheck, Pruebas y Build (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+
+      - name: Instalar dependencias principales
+        run: npm ci
+
+      - name: Auditar dependencias de producción
+        run: npm audit --omit=dev
+
+      - name: Verificar tipos (TypeScript)
+        run: npm run typecheck
+
+      - name: Ejecutar suite Vitest
+        run: npm test
+
+      - name: Compilar build de producción y PWA
+        run: npm run build
+
+      - name: Verificar servidor MCP QA
+        run: |
+          npm --prefix colmado-mcp-server ci
+          npm --prefix colmado-mcp-server run build

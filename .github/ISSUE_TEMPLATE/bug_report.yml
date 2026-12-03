@@ -1,0 +1,49 @@
+name: Reporte de error
+description: Informa un fallo funcional, visual, de seguridad no crítica o de compatibilidad en Colmado.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar **Colmado**.
+        > **Importante:** Si encontraste una vulnerabilidad de seguridad, **no abras un Issue público**. Consulta `SECURITY.md` para enviarla de forma privada.
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del error
+      description: Explica qué ocurrió y qué esperabas que sucediera.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Pasos para reproducir
+      description: Usa únicamente productos, usuarios y montos ficticios.
+      placeholder: |
+        1. Ir a '/pos'
+        2. Agregar producto al carrito...
+        3. Hacer clic en...
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Entorno de ejecución
+      options:
+        - PWA / Navegador Escritorio (Chrome, Edge, Firefox)
+        - Móvil (Android / iOS navegador o PWA)
+        - Servidor de sincronización (server/)
+        - Servidor MCP QA (colmado-mcp-server/)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión o commit
+      placeholder: "0.1.0"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Errores de consola o evidencia (sin datos privados)
+      description: Asegúrate de eliminar tokens de sincronización, rutas personales o datos reales antes de pegar.
